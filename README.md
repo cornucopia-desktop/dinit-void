@@ -1,5 +1,5 @@
 this is a vibeslopped reference repo for chimera's dinit ported
-to void, only used by [fig](https://github.com/ItsNotPaths/fig).
+to void, only used by [cornucopia](https://github.com/cornucopia-desktop/cornucopia).
 this will not be well maintained or high quality, if you know or 
 are maintaining a proper dinit-void repo, lmk and i can nuke this.
 
